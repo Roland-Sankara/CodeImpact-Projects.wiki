@@ -1,4 +1,4 @@
-# What to do
+## What to do
 Visit [scratch.mit.edu](https://scratch.mit.edu/) and sign in to your account. Click the **“Create”** button to create a new project.
 
 Your assignment is to create a Scratch animation - Imagine and create. Your project should include:
