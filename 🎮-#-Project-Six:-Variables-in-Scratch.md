@@ -1,7 +1,7 @@
 ## What to do
 Visit **[scratch.mit.edu](https://scratch.mit.edu/)** and sign in to your account. Click the **“Create”** button to create a new project.
 
-Your assignment is to **create a game in Scratch ** that uses a **variable** to keep track of the player’s score.
+Your assignment is to **create a game in Scratch** that uses a **variable** to keep track of the player’s score.
 
 ### 🏷️ Your project should include:
 * One or more Variables
