@@ -3,6 +3,7 @@ Visit **[scratch.mit.edu](https://scratch.mit.edu/)** and sign in to your accoun
 
 Your assignment is to create **an interactive Scratch project where the user types in answers to questions**. Your project should include:
 
+### 🏷️ Your project should include:
 * The **ask and wait** block
 * The **Answer** block
 * The **Join** block
