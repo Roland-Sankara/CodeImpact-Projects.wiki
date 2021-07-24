@@ -10,13 +10,13 @@ Your assignment is to create **an interactive Scratch project** - _a maze game i
 * An **event** block
 * One or more Sprites
 * **Create a Backdrop of a Maze** on the stage 
-* **Add Comment** to the code blocks - for someone to easily understand what you code does
+* **Add Comment** to the code blocks - for someone to easily understand what your code does
 
 ## 📬 How to Submit Project
 1. After creating your project, download the project to your computer.
 2. Rename the downloaded project file with your Name
-3. Upload your Project to [**this Google folder**](https://drive.google.com/drive/folders/1M-_33bgn78guak6Vb-SjRChuW1VLz9x-?usp=sharing).
+3. Upload your Project to [**this Google folder**](https://drive.google.com/drive/folders/1IUWRT_Al7s6Qc7WVYvzLqwsPQwn32j71?usp=sharing).
 
 ## 🗂️ How to Upload your project
 * Go through [**this Video recording**](https://zoom.us/rec/share/njWRSou3loGcS7SoACaq49Fx4cF5bzaC_5HiK-MOhEnBM5JalAbByyXKyF_cL0ej.2WP75pN8NFyig9Jb
-) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1M-_33bgn78guak6Vb-SjRChuW1VLz9x-?usp=sharing)
+) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1IUWRT_Al7s6Qc7WVYvzLqwsPQwn32j71?usp=sharing)
