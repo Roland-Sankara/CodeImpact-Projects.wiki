@@ -3,7 +3,11 @@ We encourage you to download these recordings and watch them and thereafter work
 
 > Here are the links to the Lessons
 
-### Lesson Seven - Variables in Scratch (Most Recent)
+### Lesson Eight - Abstraction in Scratch (Most Recent)
+* Recording: [https://bit.ly/CodeCamp-LessonEight](https://bit.ly/CodeCamp-LessonEight)
+* Project: [https://bit.ly/CI-Scratch-Project-Seven](https://bit.ly/CI-Scratch-Project-Seven)
+
+### Lesson Seven - Variables in Scratch
 * Recording: [https://bit.ly/CodeCamp-LessonSeven](https://bit.ly/CodeCamp-LessonSeven)
 * Project: [https://bit.ly/CI-Scratch-Project-Six](https://bit.ly/CI-Scratch-Project-Six)
 
