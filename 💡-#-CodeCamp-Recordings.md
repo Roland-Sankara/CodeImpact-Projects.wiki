@@ -3,7 +3,11 @@ We encourage you to download these recordings and watch them and thereafter work
 
 > Here are the links to the Lessons
 
-### Lesson Eight - Abstraction in Scratch (Most Recent)
+### Lesson Nine - Building from Scratch (Most Recent)
+* Recording: [https://bit.ly/CodeCamp-LessonNine](https://bit.ly/CodeCamp-LessonNine)
+* Project: [https://bit.ly/CI-Scratch-Project-Eight](https://bit.ly/CI-Scratch-Project-Eight)
+
+### Lesson Eight - Abstraction in Scratch
 * Recording: [https://bit.ly/CodeCamp-LessonEight](https://bit.ly/CodeCamp-LessonEight)
 * Project: [https://bit.ly/CI-Scratch-Project-Seven](https://bit.ly/CI-Scratch-Project-Seven)
 
