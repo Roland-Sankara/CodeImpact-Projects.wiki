@@ -13,7 +13,7 @@ We encourage you to download these recordings and watch them and thereafter work
 
 ### Lesson Seven - Variables in Scratch
 * Recording: [https://bit.ly/CodeCamp-LessonSeven](https://bit.ly/CodeCamp-LessonSeven)
-* Project: [https://bit.ly/CI-Scratch-Project-Six](https://bit.ly/CI-Scratch-Project-Six)
+* Project: [https://bit.ly/CI-Scratch-Project-Six](https://bit.ly/Ci-Scratch-Project-Six)
 
 ### Lesson Six - Loops in Scratch
 * Recording: [https://bit.ly/CodeCamp-LessonSix](https://bit.ly/CodeCamp-LessonSix)
