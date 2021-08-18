@@ -8,10 +8,8 @@ Your assignment is to create **your own simple HTML webpage** similar to the one
 * A short paragraph **p** about yourself
 * A list of your best animations in their order using a **ul** element
 * Another list should be your Bucket list - _a list of experiences or achievements that you hope to have or accomplish during your lifetime._
-* One or more Sprites
-* **Create a Backdrop of a Maze** on the stage 
-* **Add Comment** to the code blocks - for someone to easily understand what your code does
+* Add a **title** element in the head element with the word **"Hello World"** 
+### ...............................................
+## 👇 👇 👇 How your project could look like
 
-## How your project could look like
-👇 👇 👇
 ![intro-html](https://github.com/Roland-Sankara/CodeImpact-Projects/blob/main/Images/Hello%20World.png)
