@@ -21,5 +21,4 @@ Your assignment is to create **your own simple HTML webpage** similar to the one
 3. Upload your HTML file to [**this Google folder**](https://drive.google.com/drive/folders/1cmCXEO6wqEASmKDaajmzzhuZlxnYNKag?usp=sharing).
 
 ## 🗂️ How to Upload your project
-* Go through [**this Video recording**](https://zoom.us/rec/share/njWRSou3loGcS7SoACaq49Fx4cF5bzaC_5HiK-MOhEnBM5JalAbByyXKyF_cL0ej.2WP75pN8NFyig9Jb
-) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1cmCXEO6wqEASmKDaajmzzhuZlxnYNKag?usp=sharing)
+* Go through [**this Video recording**](https://drive.google.com/file/d/12otwSwDFCJJZi_GgNCY7Lr4rdtcALq8J/view?usp=sharing) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1cmCXEO6wqEASmKDaajmzzhuZlxnYNKag?usp=sharing)
