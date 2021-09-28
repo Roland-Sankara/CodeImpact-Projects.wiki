@@ -14,8 +14,8 @@ Your assignment is to create a Scratch animation - Imagine and create. Your proj
 ## 📬 How to Submit Project
 1. After creating your project, download the project to your computer.
 2. Rename the downloaded project file with your Name
-3. Upload your Project to [**this Google folder**](https://drive.google.com/drive/folders/1v7Dmzidywi8EmGZKIBZqIppuDPSglcN0?usp=sharing).
+3. Upload your Project to [**this Google folder**](https://drive.google.com/drive/folders/1LpMqQsyhcv-l-Pz8V9P73Hu6TsTj2T1b?usp=sharing).
 
 ## 🗂️ How to Upload your project
 * Go through [**this Video recording**](https://zoom.us/rec/share/njWRSou3loGcS7SoACaq49Fx4cF5bzaC_5HiK-MOhEnBM5JalAbByyXKyF_cL0ej.2WP75pN8NFyig9Jb
-) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1v7Dmzidywi8EmGZKIBZqIppuDPSglcN0?usp=sharing)
+) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1LpMqQsyhcv-l-Pz8V9P73Hu6TsTj2T1b?usp=sharing)
