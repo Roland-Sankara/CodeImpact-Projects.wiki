@@ -13,3 +13,11 @@ Your assignment is to create **your own simple HTML webpage** similar to the one
 ## 👇 👇 👇 How your project could look like
 
 ![intro-html](https://github.com/Roland-Sankara/CodeImpact-Projects/blob/main/Images/Hello%20World.png)
+
+## 📬 How to Submit Project
+1. After creating your Webpage.
+2. Rename your HTML file with your Name and project number.
+3. Upload your HTML file to [**this Google folder**](https://drive.google.com/drive/folders/1OOMhINGwLClQhKzs1XzmGmOZ_sqsczI5?usp=sharing).
+
+## 🗂️ How to Upload your project
+* Go through [**this Video recording**](https://drive.google.com/file/d/12otwSwDFCJJZi_GgNCY7Lr4rdtcALq8J/view?usp=sharing) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1OOMhINGwLClQhKzs1XzmGmOZ_sqsczI5?usp=sharing)
