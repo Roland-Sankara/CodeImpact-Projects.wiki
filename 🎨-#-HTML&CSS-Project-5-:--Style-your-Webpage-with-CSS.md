@@ -10,7 +10,7 @@ Your assignment is to **style one of the HTML webpages you created before**.
 * Change the font style to any style of your choice
 * Change the color of the Paragraphs and headings. 
 * Use a link tag to connect your external style sheet with your HTML 
-**Be very creative **
+**Be very creative**
 
 ### ...............................................
 
