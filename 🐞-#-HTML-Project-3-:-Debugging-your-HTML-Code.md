@@ -17,7 +17,7 @@ Your assignment is to **Debug** 👉👉 **[this HTML code](https://drive.google
 ## 📬 How to Submit Project
 1. After creating your Webpage.
 2. Rename your HTML file with your Name and project number.
-3. Upload your HTML file to [**this Google folder**](https://drive.google.com/drive/folders/1c2gang9GwXG_lX-6NpYl0DK0k5Axf6cS?usp=sharing).
+3. Upload your HTML file to [**this Google folder**](https://drive.google.com/drive/folders/1OOMhINGwLClQhKzs1XzmGmOZ_sqsczI5?usp=sharing).
 
 ## 🗂️ How to Upload your project
-* Go through [**this Video recording**](https://drive.google.com/file/d/12otwSwDFCJJZi_GgNCY7Lr4rdtcALq8J/view?usp=sharing) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1c2gang9GwXG_lX-6NpYl0DK0k5Axf6cS?usp=sharing)
+* Go through [**this Video recording**](https://drive.google.com/file/d/12otwSwDFCJJZi_GgNCY7Lr4rdtcALq8J/view?usp=sharing) to help you upload your work to the [google folder](https://drive.google.com/drive/folders/1OOMhINGwLClQhKzs1XzmGmOZ_sqsczI5?usp=sharing)
