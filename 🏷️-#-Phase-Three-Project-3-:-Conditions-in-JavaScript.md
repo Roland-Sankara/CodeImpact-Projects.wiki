@@ -3,7 +3,7 @@
 
 Your assignment is to create a simple JavaScript project after watching [this recording](https://bit.ly/JSClass-LessonThree). **_The Program should ask a user for their age and then use conditional statements to determine whether the age is Even or Odd._**
 
-**Note: **
+**Note:**
 * Age being Even means the age is divisible by two.
 * Age being Even means the age is when age divided by two you get a reminder of one. 
 
