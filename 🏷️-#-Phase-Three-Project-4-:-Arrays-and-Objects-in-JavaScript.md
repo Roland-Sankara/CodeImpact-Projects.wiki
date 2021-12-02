@@ -3,7 +3,8 @@
 
 Your assignment is to practice JavaScript using Arrays and Objects through coding challenges after watching [this recording](https://bit.ly/JSClass-LessonFour).
 
-### 🏷️ Code Challenges to Complete:
+### 🏷️ Code Challenges to Complete: 
+Don't worry they are very short and easy
 
 #### Arrays
 
