@@ -18,7 +18,7 @@ Your assignment is to create a JavaScript project that calculates the area of a 
 
 * Create a variable `diameterInput`
 * Use the `prompt()` function to ask the user for the diameter and assign the answer to the variable `diameterInput`
-* **Create a function** to calculate the area of the circle given diameter as the parameter of the function.
+* Create a function called **calculateArea** to calculate the area of the circle given diameter as the parameter of the function.
 * Use the alert function to tell the user the area of their circle
 
 #### -----------------------------------------------
