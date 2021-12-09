@@ -13,4 +13,4 @@ Your assignment is to create a simple HTML project with **Using Git and Github**
 ## 📬 How to Submit Project
 After pushing your project to GitHub;
 1. Copy the link to the Github repository, for example :[https://github.com/Roland-Sankara/DemoGit](https://github.com/Roland-Sankara/DemoGit).
-1. Submit it through this form [**Project Submission form**](https://bit.ly/Cohort6-SubmitProject).
+1. Submit it through this form [**Project Submission form**](https://bit.ly/Cohort7-SubmitProject).
