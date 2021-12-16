@@ -35,7 +35,7 @@ let textArray = ['Glad to have you here','You are most welcome','Hoooray!!!','Th
 ```js
 let colorArray = ['red','blue','teal','orange','green','purple']
 ```
-* Add a paragraph to the document using DOM Manipulation, give the paragraph any text of your choice.
+* **Add a paragraph to the document** using DOM Manipulation, give the paragraph any text of your choice.
 
 
 #### -----------------------------------------------
