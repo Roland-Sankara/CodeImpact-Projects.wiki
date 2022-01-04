@@ -1,4 +1,4 @@
-# JavaScript Programming Recordings and Projects 🌱
+# JavaScript Recordings and Projects 🌱
 We encourage you to download these recordings and watch them and thereafter work on the projects assigned respectively.
 
 > Here are the links to the Lessons
