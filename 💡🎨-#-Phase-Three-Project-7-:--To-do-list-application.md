@@ -24,7 +24,8 @@ Your assignment is to **develop a To-Do list application with HTML, style it wit
 * **Be very creative**
 
 ## 🎉 **Your project could look like this** 
-![Could look like this](https://github.com/Roland-Sankara/CodeImpact-Projects/blob/main/Images/Togiffy.gif)
+
+<img src="https://github.com/Roland-Sankara/CodeImpact-Projects/blob/main/Images/Togiffy.gif" alt="final project demo" width="800" height="400"/>
 
 ## 💡 Please Host your project when done.
 2. Your project's code should be pushed to Github and then hosted on [Netlify](https://www.netlify.com/)
