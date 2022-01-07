@@ -28,11 +28,11 @@ Your assignment is to **develop a To-Do list application with HTML, style it wit
 <img src="https://github.com/Roland-Sankara/CodeImpact-Projects/blob/main/Images/Togiffy.gif" alt="final project demo" width="800" height="400"/>
 
 ## 💡 Please Host your project when done.
-2. Your project's code should be pushed to Github and then hosted on [Netlify](https://www.netlify.com/)
+1. Your project's code should be pushed to Github and then hosted on [Netlify](https://www.netlify.com/)
 2. Share the project link on the Coding program's WhatsApp group.
 
 
 ## 📬 How to Submit Project
 After pushing your project to GitHub;
 1. Copy the link to the Github repository, for example :[https://github.com/Roland-Sankara/DemoGit](https://github.com/Roland-Sankara/DemoGit).
-1. Submit it through this form [**Project Submission form**](https://bit.ly/Cohort6-SubmitProject).
+2. Submit it through this form together with the **Netlify link **[**Project Submission form**](https://bit.ly/JSClass-SubmitFinalProject).
