@@ -35,4 +35,4 @@ Your assignment is to **develop a To-Do list application with HTML, style it wit
 ## 📬 How to Submit Project
 After pushing your project to GitHub;
 1. Copy the link to the Github repository, for example :[https://github.com/Roland-Sankara/DemoGit](https://github.com/Roland-Sankara/DemoGit).
-2. Submit it through this form together with the **Netlify link **[**Project Submission form**](https://bit.ly/JSClass-SubmitFinalProject).
+2. Submit it through this form together with the **Netlify link** --- [**Project Submission form**](https://bit.ly/JSClass-SubmitFinalProject).
